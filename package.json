@@ -1,0 +1,13 @@
+{
+  "name": "devin-desktop-zh-cn",
+  "version": "0.1.0",
+  "description": "Devin Desktop 3.15.14 的 Windows 社区简体中文补丁",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

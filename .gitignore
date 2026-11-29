@@ -1,0 +1,5 @@
+/个人资料/
+/node_modules/
+/coverage/
+*.vsix
+*.tmp
